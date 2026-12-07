@@ -77,4 +77,4 @@ agenthub/agents/youtube/db
 
 # Mobile development
 android-sdk/ 
-.vscode/
+config.bat
